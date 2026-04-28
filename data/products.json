@@ -1,0 +1,101 @@
+[
+    {
+        "name": "Campus Flat Kimochii Notebook Set / KOKUYO",
+        "description": "Set de cuadernos KOKUYO de apertura plana para escritura diaria.",
+        "link": "https://bungu.store/collections/notebook/products/campus-flat-kimochii-notebook-semi-b5-size-kokuyo",
+        "img": "",
+        "categoria": "cuaderno",
+        "color": "multicolor",
+        "precio": 8500
+    },
+    {
+        "name": "MD Notebook / MIDORI",
+        "description": "Cuaderno minimalista MIDORI con papel suave para escritura.",
+        "link": "https://bungu.store/collections/notebook/products/md-notebook-midori",
+        "img": "",
+        "categoria": "cuaderno",
+        "color": "blanco",
+        "precio": 9800
+    },
+    {
+        "name": "Kuru Toga Dive Mechanical Pencil / uni Mitsubishi Pencil",
+        "description": "Portaminas premium con mecanismo Kuru Toga para escritura uniforme.",
+        "link": "https://bungu.store/collections/pencils/products/kuru-toga-dive-0-5mm-mechanical-pencil-mitsubishi-pencil",
+        "img": "",
+        "categoria": "lapiz",
+        "color": "azul",
+        "precio": 18000
+    },
+    {
+        "name": "Kuru Toga Advance Upgrade Mechanical Pencil / uni Mitsubishi Pencil",
+        "description": "Portaminas mecánico de 0.5mm ideal para notas y dibujo técnico.",
+        "link": "https://bungu.store/collections/pencils/products/kuru-toga-advance-upgrade",
+        "img": "",
+        "categoria": "lapiz",
+        "color": "negro",
+        "precio": 7200
+    },
+    {
+        "name": "Orenznero Mechanical Pencil / Pentel",
+        "description": "Portaminas Pentel de diseño técnico para escritura precisa.",
+        "link": "https://bungu.store/collections/pencils/products/orenznero-mechanical-pencil-pentel",
+        "img": "",
+        "categoria": "lapiz",
+        "color": "negro",
+        "precio": 12500
+    },
+    {
+        "name": "Juice+ Gel Pen 0.4mm / Pilot",
+        "description": "Lapicera gel Pilot de trazo fino y tinta fluida.",
+        "link": "https://bungu.store/collections/stationery-awards-2026/products/juice-gel-pen-0-4mm-pilot",
+        "img": "",
+        "categoria": "pluma",
+        "color": "negro",
+        "precio": 3200
+    },
+    {
+        "name": "Pensiero Verita S Ballpoint Pen / Sailor",
+        "description": "Bolígrafo Sailor elegante para escritura diaria.",
+        "link": "https://bungu.store/products/pensiero-verita-s-ballpoint-pen-sailor",
+        "img": "",
+        "categoria": "pluma",
+        "color": "azul",
+        "precio": 16000
+    },
+    {
+        "name": "MONO dust CATCH Eraser / Tombow",
+        "description": "Borrador Tombow que atrapa residuos para mantener limpia la hoja.",
+        "link": "https://bungu.store/collections/erasers/products/mono-dust-catch-eraser-tombow",
+        "img": "",
+        "categoria": "borrador",
+        "color": "negro",
+        "precio": 1800
+    },
+    {
+        "name": "KADOLOOP Eraser / SEED",
+        "description": "Borrador SEED con diseño práctico para uso escolar o de oficina.",
+        "link": "https://bungu.store/collections/erasers/products/kadoloop-eraser-seed",
+        "img": "",
+        "categoria": "borrador",
+        "color": "blanco",
+        "precio": 2200
+    },
+    {
+        "name": "Mt. Fuji Eraser AIR IN / PLUS",
+        "description": "Borrador inspirado en el Monte Fuji con diseño coleccionable.",
+        "link": "https://bungu.store/collections/erasers/products/air-in-mt-fuji-eraser-plus",
+        "img": "",
+        "categoria": "borrador",
+        "color": "azul",
+        "precio": 2500
+    },
+    {
+        "name": "Sun Radar Eraser / SEED",
+        "description": "Borrador SEED de estilo clásico para uso diario.",
+        "link": "https://bungu.store/collections/erasers/products/sun-radar-eraser-seed",
+        "img": "",
+        "categoria": "borrador",
+        "color": "blanco",
+        "precio": 1700
+    }
+]
