@@ -1,4 +1,4 @@
-//* Conexion con mi BBDD
+//* Conexion con BBDD: productos
 import {MongoClient, ObjectId} from "mongodb";
 
 const URI = "mongodb://admin:aplicacionesHibridas@ac-ddijjsn-shard-00-00.ecihoe2.mongodb.net:27017,ac-ddijjsn-shard-00-01.ecihoe2.mongodb.net:27017,ac-ddijjsn-shard-00-02.ecihoe2.mongodb.net:27017/?ssl=true&replicaSet=atlas-jwsuzw-shard-0&authSource=admin&appName=AH20232CP1";

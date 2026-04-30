@@ -1,0 +1,27 @@
+[
+    {
+        "name": "Papelería Sakura",
+        "description": "Tienda especializada en productos de papelería japonesa con enfoque en diseño minimalista.",
+        "img": "/img/clientes/sakura.jpg"
+    },
+    {
+        "name": "Studio Kawaii",
+        "description": "Marca orientada a artículos de librería con estética cute y colores pastel.",
+        "img": "/img/clientes/kawaii.jpg"
+    },
+    {
+        "name": "Oficina Zen",
+        "description": "Proveedor de insumos de oficina enfocado en productividad y organización.",
+        "img": "/img/clientes/zen.jpg"
+    },
+    {
+        "name": "Creative Minds",
+        "description": "Cliente dedicado a productos creativos para artistas, diseñadores y estudiantes.",
+        "img": "/img/clientes/creative.jpg"
+    },
+    {
+        "name": "Paper World",
+        "description": "Distribuidor de artículos de papelería clásicos y modernos para uso diario.",
+        "img": "/img/clientes/paperworld.jpg"
+    }
+]

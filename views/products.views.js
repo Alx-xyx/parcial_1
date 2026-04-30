@@ -58,14 +58,13 @@ export function createProductPage(producto){
     html += "</nav>";
     html += "<h1>Producto</h1>"
     html += "<h2>" + producto.name + "</h2>"
-    html += "<img src='" + producto.img + "' alt='" + producto.name + "' style='max-width:300px;' />"   
+    html += `<img src="/${producto.img}" alt="${producto.name}" width="300">`;
     html += "<p>" + producto.description + "</p>"
     html += "<p>Categoria: " + producto.categoria  +  "</p>"
     html += "<p>Color: " + producto.color  + "</p>"
     html += "<p>$" + producto.precio + "</p>"
     html += "<p>Link del producto: <a href='" + producto.link + "' target='_blank'>Ver más</a></p>"
     html += `<a href="/productos">Volver</a>`
-
     return createPage(html);
 }
 
