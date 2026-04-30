@@ -5,7 +5,7 @@ export function createClientList(clientes){
     html += "<nav style='padding:10px; background:#333; color:white;'>";
     html += "<a href='/' style='color:white; margin-right:15px;'>Inicio</a>";
     html += "<a href='/productos' style='color:white; margin-right:15px;'>Productos</a>";
-    html += "<a href='/nosotros' style='color:white;'>Nosotros</a>";
+    html += "<a href='/clientes' style='color:white;'>Clientes</a>";
     html += "<a href='/contacto' style='color:white; margin-right:15px;'>Contacto</a>";
     html += "</nav>";
     html += "<h1>Listado de clientes</h1>"
@@ -30,7 +30,7 @@ export function createHomePage(){
     html += "<nav style='padding:10px; background:#333; color:white;'>";
     html += "<a href='/' style='color:white; margin-right:15px;'>Inicio</a>";
     html += "<a href='/productos' style='color:white; margin-right:15px;'>Productos</a>";
-    html += "<a href='/nosotros' style='color:white;'>Nosotros</a>";
+    html += "<a href='/clientes' style='color:white;'>Clientes</a>";
     html += "<a href='/contacto' style='color:white; margin-right:15px;'>Contacto</a>";
     html += "</nav>";
     html += "<main style='padding:20px;'>";
@@ -43,5 +43,79 @@ export function createHomePage(){
     html += "</ul>";
     html += "</section>";
     html += "</main>";
+    return createPage(html);
+}
+
+export function createClientPage(cliente){
+    let html = ""
+    html += "<nav style='padding:10px; background:#333; color:white;'>";
+    html += "<a href='/' style='color:white; margin-right:15px;'>Inicio</a>";
+    html += "<a href='/productos' style='color:white; margin-right:15px;'>Productos</a>";
+    html += "<a href='/clientes' style='color:white; margin-right:15px;'>Clientes</a>";
+    html += "<a href='/contacto' style='color:white; margin-right:15px;'>Contacto</a>";
+    html += "</nav>";
+    html += "<h1>Cliente</h1>"
+    html += "<h2>" + cliente.nombre + "</h2>"
+    html += "<p>" + cliente.email + "</p>"
+    html += `<a href="/clientes">Volver</a>`
+    return createPage(html);
+}
+
+export function createErrorPage(error){
+    let html = ""
+    html += "<h1>Error</h1>"
+    html += "<p>" + error + "</p>"
+    html += `<a href="/clientes">Volver</a>`
+    return createPage(html);
+}
+
+export function createClientForm(){
+    let html = ""
+    html += "<h1>Agregar nuevo cliente</h1>"
+    html += "<form action='/clientes/agregar' method='post'>"
+    html += "<div>"
+    html += "<label>Nombre</label>"
+    html += "<input type='text' name='nombre' />"
+    html += "</div>"
+    html += "<div>"
+    html += "<label>Email</label>"
+    html += "<input type='email' name='email' />"
+    html += "</div>"
+    html += "<input type='submit' value='Agregar' />"
+    html += "</form>"
+    html += `<a href="/clientes">Volver</a>`
+    return createPage(html);
+}
+
+export function createEditForm(cliente){
+    console.log(cliente);
+    let html = ""
+    html += "<h1>Editar cliente</h1>"
+    html += `<form action='/clientes/editar/${cliente._id}' method='post'>`
+    html += "<div class='mb-3'>"
+    html += "<label class='form-label'>Nombre</label>"
+    html += `<input class='form-control' type='text' name='nombre' value='${cliente.nombre}' />`
+    html += "</div>"
+    html += "<div class='mb-3'>"
+    html += "<label class='form-label'>Email</label>"
+    html += `<input class='form-control' type='email' name='email' value='${cliente.email}' />`
+    html += "</div>"
+    html += "<button type='submit' class='btn btn-primary'>Guardar cambios</button>"
+    html += "</form>"
+    html += `<a href="/clientes">Volver</a>`
+    return createPage(html);
+}
+
+export function deleteClient(cliente){
+    let html = ""
+    html += "<h1>Eliminar cliente</h1>"
+    html += `<form action='/clientes/borrar/${cliente._id}' method='post'>`
+    html += `<p>¿Estas seguro que deseas eliminar el cliente ${cliente.nombre}?</p>`
+    html += `<p>` + cliente._id + `?</p>`    
+    html += `<p>` + cliente.nombre + `?</p>`
+    html += `<p>` + cliente.email + `?</p>`    
+    html += `<input type='submit' value='Eliminar' />`
+    html += "</form>"
+    html += `<a href="/clientes"> Volver</a>`
     return createPage(html);
 }

@@ -5,7 +5,7 @@ export function createProductList(productos){
     html += "<nav style='padding:10px; background:#333; color:white;'>";
     html += "<a href='/' style='color:white; margin-right:15px;'>Inicio</a>";
     html += "<a href='/productos' style='color:white; margin-right:15px;'>Productos</a>";
-    html += "<a href='/nosotros' style='color:white;'>Nosotros</a>";
+    html += "<a href='/clientes' style='color:white; margin-right:15px;'>Clientes</a>";
     html += "<a href='/contacto' style='color:white; margin-right:15px;'>Contacto</a>";
     html += "</nav>";
     html += "<h1>Listado de productos</h1>"
@@ -30,7 +30,7 @@ export function createHomePage(){
     html += "<nav style='padding:10px; background:#333; color:white;'>";
     html += "<a href='/' style='color:white; margin-right:15px;'>Inicio</a>";
     html += "<a href='/productos' style='color:white; margin-right:15px;'>Productos</a>";
-    html += "<a href='/nosotros' style='color:white;'>Nosotros</a>";
+    html += "<a href='/clientes' style='color:white; margin-right:15px;'>Clientes</a>";
     html += "<a href='/contacto' style='color:white; margin-right:15px;'>Contacto</a>";
     html += "</nav>";
     html += "<main style='padding:20px;'>";
@@ -40,7 +40,7 @@ export function createHomePage(){
     html += "<h2>Secciones</h2>";
     html += "<ul>";
     html += "<li><a href='/productos'>Ver productos</a></li>";
-    html += "<li><a href='/contacto'>Contacto</a></li>";
+    html += "<li><a href='/clientes'>Ver clientes</a></li>";
     html += "<li><a href='/nosotros'>Sobre nosotros</a></li>";
     html += "</ul>";
     html += "</section>";
@@ -53,8 +53,8 @@ export function createProductPage(producto){
     html += "<nav style='padding:10px; background:#333; color:white;'>";
     html += "<a href='/' style='color:white; margin-right:15px;'>Inicio</a>";
     html += "<a href='/productos' style='color:white; margin-right:15px;'>Productos</a>";
+    html += "<a href='/clientes' style='color:white; margin-right:15px;'>Clientes</a>";
     html += "<a href='/contacto' style='color:white; margin-right:15px;'>Contacto</a>";
-    html += "<a href='/nosotros' style='color:white;'>Nosotros</a>";
     html += "</nav>";
     html += "<h1>Producto</h1>"
     html += "<h2>" + producto.name + "</h2>"
@@ -74,7 +74,6 @@ export function createErrorPage(error){
     html += "<p>" + error + "</p>"
     html += `<a href="/productos">Volver</a>`
     return createPage(html);
-
 }
 
 export function createProductForm(){
